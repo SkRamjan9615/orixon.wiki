@@ -1,0 +1,1 @@
+ORIXON (`org.orixon.app`) • Open-Source under Apache License 2.0 • [Website](https://skramjan9615.github.io/orixon/) • [Releases](https://github.com/SkRamjan9615/orixon/releases) • Created by Sk Ramjan Ali
